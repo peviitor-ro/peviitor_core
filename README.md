@@ -20,8 +20,8 @@ Workflows, pipelines and code that is validating the rules, keeping the index up
 | workmode       | string   | No       | "remote", "on-site", "hybrid".  **workmode** only: "remote", "on-site", "hybrid"|
 | date           | pdate     | No       | Data scrape/indexare (ISO8601). **date** = UTC ISO8601 timestamp of scrape (ex: "2026-01-18T10:00:00Z")|
 | status         | string   | No       | "scraped", "tested", "published", "verified". **status** starts "scraped", progresses: scraped → tested → published → verified|
-| vdate          | date     | No       | Verified date (ISO8601). **vdate** set only when validation="verified"|
-| expirationdate | date     | No       | Data expirare estimată job.  **expirationdate** = vdate + 30 days max, or extract from job page|
+| vdate          | pdate     | No       | Verified date (ISO8601). **vdate** set only when validation="verified"|
+| expirationdate | pdate     | No       | Data expirare estimată job.  **expirationdate** = vdate + 30 days max, or extract from job page|
 | salary         | string   | No       | Interval salarial + currency (ex: "5000-8000 RON", "4000 EUR"). **salary** format: "MIN-MAX CURRENCY" ; must be a string not an array.|
 
 ## Job Status Flow
