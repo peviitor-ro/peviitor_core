@@ -18,7 +18,7 @@ Workflows, pipelines and code that is validating the rules, keeping the index up
 | location       | string[] | No       | Location or detailed address.  **location** Romanian cities/addresses, **DIACRITICS ACCEPTED** (ex: "București", "Cluj-Napoca"). multi-valued, stored as array|
 | tags           | string[] | No       | Tag-uri skills/educație/experiență. **tags** lowercase, max 20 entries, standardized values only, **NO DIACRITICS**|
 | workmode       | string   | No       | "remote", "on-site", "hybrid".  **workmode** only: "remote", "on-site", "hybrid"|
-| date           | date     | No       | Data scrape/indexare (ISO8601). **date** = UTC ISO8601 timestamp of scrape (ex: "2026-01-18T10:00:00Z")|
+| date           | pdate     | No       | Data scrape/indexare (ISO8601). **date** = UTC ISO8601 timestamp of scrape (ex: "2026-01-18T10:00:00Z")|
 | status         | string   | No       | "scraped", "tested", "published", "verified". **status** starts "scraped", progresses: scraped → tested → published → verified|
 | vdate          | date     | No       | Verified date (ISO8601). **vdate** set only when validation="verified"|
 | expirationdate | date     | No       | Data expirare estimată job.  **expirationdate** = vdate + 30 days max, or extract from job page|
